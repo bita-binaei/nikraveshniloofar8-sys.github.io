@@ -1,0 +1,1 @@
+Optional: Add your own web-licensed B Roya WOFF2 or TTF files here as B-Roya-Regular.woff2 and B-Roya-Bold.woff2 (or B-Roya-Regular.ttf and B-Roya-Bold.ttf). No font files are bundled. The site also tries the installed B Roya font. Other typefaces load from Google Fonts when available.
